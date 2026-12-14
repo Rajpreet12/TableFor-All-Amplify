@@ -1,0 +1,19 @@
+Amplify your Ideas competition evidence
+
+Requirement: Install the AWS Amplify skill in AWS Agent Toolkit and use it to build the app.
+
+Installation date: 2026-12-10
+AWS CLI version: aws-cli/2.43.4
+Command: aws --region us-east-1 agent-toolkit add-skill --skill-name aws-amplify --agent universal
+Result: Installed aws-amplify (v3) to Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf).
+
+The installed skill's Gen 3 instructions were read and followed for this project:
+- Verified AWS Amplify credentials with `aws amplifygen3 app list`.
+- Checked that the `tableforall` app name did not already exist.
+- Initialized this project with `aws amplifygen3 local init --type fullstack`.
+- Created the first schema migration with `aws amplifygen3 local migration create`.
+
+Toolkit verification command: `aws agent-toolkit list-installed-skills`
+Verified skill: `aws-amplify`, Agent: `Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)`.
+
+This text records the command output for the repository. Keep a screenshot from the AWS Agent Toolkit CLI or its installed-skills view as additional proof for Builder Center if requested.

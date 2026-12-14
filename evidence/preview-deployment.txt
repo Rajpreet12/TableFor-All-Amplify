@@ -1,0 +1,17 @@
+TableForAll preview deployment evidence
+
+Date: 2026-12-10
+App: tableforall
+Environment: preview
+Deployment ID: o3wqpo4h1f
+Public URL: https://preview-xjsa--tableforall.amplify.app
+
+AWS Amplify Gen 3 CLI result:
+- Deployment succeeded in 3m 23s.
+- Backend status: READY.
+- Migration applied: 20261210154639_create_meal_coordination_tables.
+- Amplify CLI reported the backend `/health` endpoint answered HTTP 200.
+- Amplify CLI reported the deployed website answered HTTP 200.
+
+Outstanding check:
+- Amplify's automatic database security lint did not run because the local backend container image was unavailable and Docker Desktop was not running. The migration enables row-level security on both tables and defines explicit grants and policies. Run `aws amplifygen3 db lint --env preview` after a local PostgreSQL client or the required Docker image is available.
